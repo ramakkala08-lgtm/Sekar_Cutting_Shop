@@ -8,13 +8,13 @@
 ===================================================== */
 
 const SALON_CONFIG = {
-  name: "Shekar Saloon ",                 // shown in navbar, footer, chat header
-  phone: "+919876543210",             // used for the Call button (tel:)
-  whatsapp: "919876543210",           // digits only, used for wa.me links
+  name: "Shekar Cutting Shop",                 // shown in navbar, footer, chat header
+  phone: "+916309311788",             // used for the Call button (tel:)
+  whatsapp: "916309311788",           // digits only, used for wa.me links
   address: {
-    lines: ["25 Main Road,", "Hanamkonda,", "Telangana – 506001"],
-    inline: "25 Main Road, Hanamkonda, Telangana – 506001",
-    mapsQuery: "Stylish Salon Salon, Hanamkonda, Telangana"
+    lines: ["muthyampet,", "dandepally,", "Telangana – 504206"],
+    inline: "muthyampet, dandepally, Telangana – 504206",
+    mapsQuery: "Shekar Cutting Shop, mancherial, Telangana"
   },
   timings: "Open every day, 10:00 AM – 9:00 PM",
 
