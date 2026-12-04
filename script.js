@@ -22,13 +22,13 @@ const SALON_CONFIG = {
   // Add, remove or edit entries here — buttons are built automatically.
   chatbot: {
     questions: [
-      { label: "How much is a haircut?", answer: "A regular haircut starts at ₹250." },
+      { label: "How much is a haircut?", answer: "A regular haircut starts at ₹80." },
       { label: "How much is shaving?", answer: "A clean shave starts at ₹150." },
-      { label: "How much is a child haircut?", answer: "A kids haircut starts at ₹200." },
-      { label: "How much is beard trimming?", answer: "Beard trimming starts at ₹150." },
-      { label: "How much for hair + beard?", answer: "Haircut + beard starts at ₹350." },
+      { label: "How much is a child haircut?", answer: "A kids haircut starts at ₹100." },
+      { label: "How much is beard trimming?", answer: "Beard trimming starts at ₹100." },
+      { label: "How much for hair + beard?", answer: "Haircut + beard starts at ₹150." },
       { label: "What are your timings?", answer: "We are open every day from 10:00 AM to 9:00 PM." },
-      { label: "Where are you located?", answer: "We are located at 25 Main Road, Hanamkonda, Telangana." }
+      { label: "Where are you located?", answer: "We are located at muthampet, dandepally, Telangana." }
     ]
   }
 };
