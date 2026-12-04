@@ -8,9 +8,9 @@
 ===================================================== */
 
 const SALON_CONFIG = {
-  name: "Shekar Cutting Shop",                 // shown in navbar, footer, chat header
-  phone: "+916309311788",             // used for the Call button (tel:)
-  whatsapp: "916309311788",           // digits only, used for wa.me links
+  name: "Devi Hair saloon",                 // shown in navbar, footer, chat header
+  phone: "+91 831 758 0140",             // used for the Call button (tel:)
+  whatsapp: "+91 831 758 0140",           // digits only, used for wa.me links
   address: {
     lines: ["muthyampet,", "dandepally,", "Telangana – 504206"],
     inline: "muthyampet, dandepally, Telangana – 504206",
