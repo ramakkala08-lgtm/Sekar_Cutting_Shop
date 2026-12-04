@@ -9,8 +9,8 @@
 
 const SALON_CONFIG = {
   name: "Devi Hair saloon",                 // shown in navbar, footer, chat header
-  phone: "+91 831 758 0140",             // used for the Call button (tel:)
-  whatsapp: "+91 831 758 0140",           // digits only, used for wa.me links
+  phone: "+918317580140",             // used for the Call button (tel:)
+  whatsapp: "+918317580140",           // digits only, used for wa.me links
   address: {
     lines: ["muthyampet,", "dandepally,", "Telangana – 504206"],
     inline: "muthyampet, dandepally, Telangana – 504206",
